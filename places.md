@@ -16,3 +16,33 @@ A funciton which is executed when entering the place.
 
 ## Returns:
 A new place which can be added to the place table.
+
+## Example
+
+```lua
+api.places = {
+  castle = api.newPlace(
+    "castel",
+    "The dark big castle",
+    {
+      api.newWay("tower", true)
+    },
+    {
+      "The castle",
+      "It is very grand. The family which lives there once is now gone."
+    },
+    function()
+    end
+  ),
+  tower = api.newPlace(
+    "Tower",
+    "A very heigh tower.",
+    {
+      api.newWay("castle", true),
+    },
+    nil,
+    function()
+    end
+  )
+}
+```
